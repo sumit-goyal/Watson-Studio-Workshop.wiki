@@ -10,8 +10,8 @@ Follow these steps to get started with Watson Studio. The setup will take about 
 2. Login with your credentials at https://console.bluemix.net
 
 3. Create a Watson Studio service
-    * Click on “Catalog” in the top menu 
-    * Search for “Watson Studio” in the search bar. You will find a tile like this:
+    * Click on [Catalog](https://cloud.ibm.com/catalog) in the top menu 
+    * Search for [Watson Studio in the search](https://cloud.ibm.com/catalog?search=Watson%20Studio) bar. You will find a tile like this:
 
 ![Watson-Studio-Tile](https://github.com/sumit-goyal/Watson-Studio-Workshop/blob/master/docs/images/Watson-Studio-Tile.png)
 
@@ -22,8 +22,8 @@ Follow these steps to get started with Watson Studio. The setup will take about 
     * Click on "Create" at the bottom right.
 
  4. Create a Cloud Object Storage service
-    * Click on “Catalog” in the top menu
-    * Search for “Object Storage” in the search bar. You will find a tile like this:
+    * Click on [Catalog](https://cloud.ibm.com/catalog) in the top menu
+    * Search for  [Object Storage in the search](https://cloud.ibm.com/catalog?search=object%20storage) bar. You will find a tile like this:
 
 ![Object-Storage-Tile](https://github.com/sumit-goyal/Watson-Studio-Workshop/blob/master/docs/images/Object-Storage-Tile.png)
 
