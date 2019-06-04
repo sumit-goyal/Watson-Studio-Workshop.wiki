@@ -1,26 +1,25 @@
-Hello, to get you started quickly with Watson Studio, follow these setup steps. It will take about 10 minutes.
+Follow these steps to get started with Watson Studio. The setup will take about 10 minutes. Contact support or workshop instructors for queries.
  
 1. Create an IBM Cloud account (if you already have one, skip to step 2)
    * Go to https://console.bluemix.net
    * Click on “Create a free account”
    * Fill-in the required details
    * Click on “Create Account”
-   * You will get a confirmation email in a few minutes - Confirm account
+   * You will get a confirmation email in a few minutes - Confirm account creation
 
 2. Login with your credentials at https://console.bluemix.net
 
 3. Create a Watson Studio service
-    * Click on “Catalog” in the top menu
+    * Click on “Catalog” in the top menu 
     * Search for “Watson Studio” in the search bar. You will find a tile like this:
 
 ![Watson-Studio-Tile](https://github.com/sumit-goyal/Watson-Studio-Workshop/blob/master/docs/images/Watson-Studio-Tile.png)
 
-
     * Click on the tile
-    * Choose a Service name of your choice
-    * Choose a region - Germany
+    * Choose a "Service name" of your choice
+    * Choose a region - Frankfurt
     * Pricing plan - Lite is good for the workshop. It is free.
-    * Click on “Create” at the bottom right.
+    * Click on "Create" at the bottom right.
 
  4. Create a Cloud Object Storage service
     * Click on “Catalog” in the top menu
@@ -33,4 +32,4 @@ Hello, to get you started quickly with Watson Studio, follow these setup steps. 
     * Pricing plan - Lite is good for the workshop. It is free as well.
     * Click on “Create” at the bottom right.
 
-5. Log into https://eu-de.dataplatform.cloud.ibm.com with your IBM Cloud account credentials. You are all set for working with Watson Studio!
+5. Log into https://eu-de.dataplatform.cloud.ibm.com with your IBM Cloud account credentials. You are all set to work with Watson Studio!
