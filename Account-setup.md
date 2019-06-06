@@ -1,13 +1,13 @@
 Follow these steps to get started with Watson Studio. The setup will take about 10 minutes. Contact support or workshop instructors for queries.
  
 1. Create an IBM Cloud account (if you already have one, skip to step 2)
-   * Go to https://console.bluemix.net
+   * Go to https://cloud.ibm.com/
    * Click on “Create a free account”
    * Fill-in the required details
    * Click on “Create Account”
    * You will get a confirmation email in a few minutes - Confirm account creation
 
-2. Login with your credentials at https://console.bluemix.net
+2. Login with your credentials at https://cloud.ibm.com/
 
 3. Create a Watson Studio service
     * Click on [Catalog](https://cloud.ibm.com/catalog) in the top menu 
